@@ -74,15 +74,14 @@ _Exemples correctes:_
 ## 5️⃣ Cos de la Pull Request
 **Estructura recomanada:**
 ```
-
-### Context
+Context
 Breu explicació del problema o del motiu del canvi.
 
-### Canvis principals
+Canvis principals
 - Llista clara dels canvis realitzats
 - Què s’ha afegit, ajustat o refactoritzat
 
-### Notes
+Notes
 - Decisions de disseny
 - Limitacions actuals
 - Passos previstos en futures iteracions (si escau)
@@ -126,7 +125,7 @@ En tancar la PR (ojo, sempre que sigui possible el propietari de la PR es gestio
 
 ## 📘 Recursos per aprendre Markdown
 
-****Deixo 2 pàgines molt interessants per aprendre a documentar en Markdown:
+Deixo 2 pàgines molt interessants per aprendre a documentar en Markdown:
 
 ### Markdown Live Preview
 Editor en línia per practicar Markdown amb previsualització immediata.  
